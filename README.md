@@ -10,7 +10,7 @@ Add-ons ("community features") that install from inside Zeus.
 
 | | Latest | Get it |
 | --- | --- | --- |
-| **Elecraft KPA1500** — meters and buttons for the amp and its ATU; works with a FlexRadio too; the amp follows the VFO; Standby on Tune; "No antenna?" warning; a browser page for your computer, tablet or phone; power-on over the network | 1.4.4 | [**Download**](https://github.com/kw4ex/kpa1500-for-zeus/releases/latest) · [Guide (PDF)](https://github.com/kw4ex/kpa1500-for-zeus/blob/main/docs/guides/KPA1500-for-Zeus-guide.pdf) |
+| **Elecraft KPA1500** — meters and buttons for the amp and its ATU; works with a FlexRadio too; the amp follows the VFO; Standby on Tune; "No antenna?" warning; a browser page for your computer, tablet or phone; power-on over the network | 1.5.0 | [**Download**](https://github.com/kw4ex/kpa1500-for-zeus/releases/latest) · [Guide (PDF)](https://github.com/kw4ex/kpa1500-for-zeus/blob/main/docs/guides/KPA1500-for-Zeus-guide.pdf) |
 | **FlexControl Knob** — VFO tuning, AF volume, AGC gain and more; every press programmable | 1.0.1 | [**Download**](https://github.com/kw4ex/flexknob-for-zeus/releases/latest) · [Guide (PDF)](https://github.com/kw4ex/flexknob-for-zeus/blob/main/docs/guides/FlexControl-Knob-for-Zeus-guide.pdf) |
 
 **How to download a Zeus add-on:** click its **Download**, scroll to **Assets** at the bottom of that page, and
